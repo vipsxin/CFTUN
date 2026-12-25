@@ -14,8 +14,8 @@
 bash <(curl -fsSL https://raw.githubusercontent.com/vipsxin/CFTUN/main/install.sh)
 ```
 
-按提示输入 Token、域名、端口、协议，最后在后台添加
-`Public Hostname → HTTP://localhost:端口`。
+按提示输入 Token、域名、端口、协议，最后在Cloudflare后台-网络-添加
+`Public Hostname → HTTP://129.0.0.1:端口`。端口对应VPS的singbox开放端口。
 
 ## 管理
 ```bash
