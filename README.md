@@ -1,4 +1,4 @@
-# CFTUN
+
 # sing-box + Cloudflare Tunnel 一键脚本
 
 支持 Debian/Ubuntu（systemd），amd64/arm64。
@@ -26,4 +26,4 @@ bash install.sh uninstall
 ```
 
 ## 注意
-不要把 Token、UUID 或节点链接提交到仓库。
+
