@@ -1,7 +1,7 @@
 
 # sing-box + Cloudflare Tunnel 一键脚本
 
-支持 Debian/Ubuntu（systemd），amd64/arm64。
+支持 Debian/Ubuntu（systemd），Alpine，amd64/arm64。
 
 ## 准备
 1. Cloudflare Zero Trust 后台新建一个隧道，复制 Token（`eyJ` 开头）。
