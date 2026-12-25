@@ -11,7 +11,7 @@
 把 `你的用户名/仓库名` 换成自己的：
 
 ```bash
-bash <(curl -fsSL https://raw.githubusercontent.com/你的用户名/仓库名/main/install.sh)
+bash <(curl -fsSL https://raw.githubusercontent.com/vipsxin/CFTUN/main/install.sh)
 ```
 
 按提示输入 Token、域名、端口、协议，最后在后台添加
